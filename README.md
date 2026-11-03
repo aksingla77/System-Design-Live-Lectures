@@ -15,6 +15,17 @@ learning Low-Level Design (LLD).
 Topics include LLD vs. HLD and DSA, classes and objects, constructors,
 access modifiers, encapsulation, `static`, `final`, enums, and packages.
 
+### 02: The four pillars of OOP
+
+- [Whiteboard notes](Lecture-02-OOP-Pillars/Lecture-02-Whiteboard.excalidraw)
+- [Food-ordering example](Lecture-02-OOP-Pillars/code/src/com/foodapp)
+- [Live-coding exercises](Lecture-02-OOP-Pillars/code/live)
+- [Quizzes](Lecture-02-OOP-Pillars/code/src/com/foodapp/quiz)
+
+Topics include encapsulation, inheritance, `super` and constructors,
+method overriding, abstract classes, interfaces, upcasting and
+downcasting, overloading vs. overriding, and polymorphism.
+
 ## Using the material
 
 Open [Excalidraw](https://excalidraw.com) and use **Open** to load the
