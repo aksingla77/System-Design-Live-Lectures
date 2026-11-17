@@ -26,6 +26,19 @@ Topics include encapsulation, inheritance, `super` and constructors,
 method overriding, abstract classes, interfaces, upcasting and
 downcasting, overloading vs. overriding, and polymorphism.
 
+### 03: The Java toolkit for LLD
+
+- [Whiteboard notes](Lecture-03-Java-Toolkit/Lecture-03-Whiteboard.excalidraw)
+- [Food-ordering example](Lecture-03-Java-Toolkit/code/src/com/foodapp)
+- [Live-coding exercises](Lecture-03-Java-Toolkit/code/live)
+- [Quizzes](Lecture-03-Java-Toolkit/code/src/com/foodapp/quiz)
+
+Topics include choosing between `List`, `Set`, `Map` and `Queue`,
+`equals()` and `hashCode()`, generics and a generic `Repository<T>`,
+exceptions (checked, unchecked and custom), anonymous classes and
+lambdas, and a first look at threads: race conditions, `synchronized`,
+`AtomicInteger` and `ConcurrentHashMap`.
+
 ## Using the material
 
 Open [Excalidraw](https://excalidraw.com) and use **Open** to load the

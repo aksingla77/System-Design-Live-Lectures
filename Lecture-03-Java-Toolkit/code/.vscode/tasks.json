@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "javac: build all",
+            "type": "process",
+            "command": "javac",
+            "args": [
+                "-d", "out",
+                "--source-path", "src",
+                "src/com/foodapp/Main.java",
+                "src/com/foodapp/quiz/q03/Quiz03SetTrap.java",
+                "src/com/foodapp/quiz/q04/Quiz04MapPut.java",
+                "src/com/foodapp/quiz/q05/Quiz05RawList.java",
+                "src/com/foodapp/quiz/q06/Quiz06Finally.java",
+                "src/com/foodapp/quiz/q08/Quiz08Lambdas.java",
+                "src/com/foodapp/quiz/q09/Quiz09LastPlate.java",
+                "src/com/foodapp/quiz/q10/Quiz10LostUpdate.java"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        },
+        {
+            "label": "java: run Main",
+            "type": "process",
+            "command": "java",
+            "args": ["-cp", "out", "com.foodapp.Main"],
+            "dependsOn": "javac: build all",
+            "problemMatcher": []
+        }
+    ]
+}
