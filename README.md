@@ -39,6 +39,18 @@ exceptions (checked, unchecked and custom), anonymous classes and
 lambdas, and a first look at threads: race conditions, `synchronized`,
 `AtomicInteger` and `ConcurrentHashMap`.
 
+### 04: UML diagrams
+
+- [Whiteboard notes](Lecture-04-UML-Diagrams/Lecture-04-Whiteboard.excalidraw)
+- [Java examples](Lecture-04-UML-Diagrams/code/src)
+
+Topics include class diagrams (attributes, methods, types and
+visibility), interfaces, abstract classes and enums, is-a vs. has-a,
+inheritance, implementation, association, aggregation, composition,
+multiplicity, dependency, composition over inheritance (with the
+Stack, Duck and Car examples), reading a full class diagram for a
+library system, and sequence diagrams.
+
 ## Using the material
 
 Open [Excalidraw](https://excalidraw.com) and use **Open** to load the
@@ -47,6 +59,7 @@ downloaded whiteboard file.
 For the Java examples, install a JDK (Java 11 or newer). Open the
 lecture's `code` folder in VS Code with the Extension Pack for Java.
 The included build task compiles the main example and quizzes; the
-**Food app (Main)** launch configuration runs the food-ordering example.
+**Food app (Main)** launch configuration runs the food-ordering example
+(in Lecture 4, **Library system (Main)**).
 The `live` folder contains practice exercises that may be incomplete
 during a lecture.

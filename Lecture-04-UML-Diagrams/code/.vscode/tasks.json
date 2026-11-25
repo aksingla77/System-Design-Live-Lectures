@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "javac: build all",
+            "type": "process",
+            "command": "javac",
+            "args": [
+                "-d", "out",
+                "--source-path", "src",
+                "src/f16_composition_over_inheritance/bad/Quiz16StackTrap.java",
+                "src/f16_composition_over_inheritance/good/Main.java",
+                "src/f17_more_composition/duck/Main.java",
+                "src/f17_more_composition/car/Main.java",
+                "src/f18_library/Main.java",
+                "src/f19_sequence_atm/Main.java"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        },
+        {
+            "label": "java: run library system",
+            "type": "process",
+            "command": "java",
+            "args": ["-cp", "out", "f18_library.Main"],
+            "dependsOn": "javac: build all",
+            "problemMatcher": []
+        }
+    ]
+}
+

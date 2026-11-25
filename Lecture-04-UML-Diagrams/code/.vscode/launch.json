@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Library system (Main)",
+            "request": "launch",
+            "mainClass": "f18_library.Main"
+        },
+        {
+            "type": "java",
+            "name": "Current file",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
