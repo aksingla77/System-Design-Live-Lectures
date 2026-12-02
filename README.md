@@ -51,6 +51,18 @@ multiplicity, dependency, composition over inheritance (with the
 Stack, Duck and Car examples), reading a full class diagram for a
 library system, and sequence diagrams.
 
+### 05: SOLID principles
+
+- [Whiteboard notes](Lecture-05-SOLID/Lecture-05-Whiteboard.excalidraw)
+- [Java examples](Lecture-05-SOLID/code/src): one folder per slide, each
+  with a runnable `before` (the problem) and `after` (the fix)
+
+Topics include the single responsibility, open/closed, Liskov
+substitution (three ways to break it), interface segregation and
+dependency inversion principles, each with a bad example and its fix;
+dependency injection; DRY, KISS and YAGNI; and spotting violations in
+code and class diagrams.
+
 ## Using the material
 
 Open [Excalidraw](https://excalidraw.com) and use **Open** to load the
@@ -60,6 +72,7 @@ For the Java examples, install a JDK (Java 11 or newer). Open the
 lecture's `code` folder in VS Code with the Extension Pack for Java.
 The included build task compiles the main example and quizzes; the
 **Food app (Main)** launch configuration runs the food-ordering example
-(in Lecture 4, **Library system (Main)**).
+(in Lecture 4, **Library system (Main)**; in Lecture 5, open any `Main.java`
+and use **Current file**).
 The `live` folder contains practice exercises that may be incomplete
 during a lecture.
