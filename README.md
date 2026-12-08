@@ -63,6 +63,22 @@ dependency inversion principles, each with a bad example and its fix;
 dependency injection; DRY, KISS and YAGNI; and spotting violations in
 code and class diagrams.
 
+### 06: Approaching an LLD problem
+
+- [Whiteboard notes](Lecture-06-Approaching-an-LLD-Problem/Lecture-06-Whiteboard.excalidraw)
+- [Java code](Lecture-06-Approaching-an-LLD-Problem/code/src): `iteration1`
+  (the first working version, plus `ProblemsDemo`) and `iteration2` (the
+  improved design)
+
+Topics include what "Design X" means in an interview, what interviewers
+evaluate, and a five-step approach (clarify requirements, find entities,
+define attributes and methods, draw relationships, write code), applied
+live to a Library Management System. Along the way: how to decide whether
+something needs its own class, relationship (association) classes like
+`Loan`, and the common kinds of classes in an LLD (entity, enum, service,
+strategy, repository, factory). The first version is then broken by
+new requirements and fixed with Singleton and Strategy.
+
 ## Using the material
 
 Open [Excalidraw](https://excalidraw.com) and use **Open** to load the
@@ -72,7 +88,7 @@ For the Java examples, install a JDK (Java 11 or newer). Open the
 lecture's `code` folder in VS Code with the Extension Pack for Java.
 The included build task compiles the main example and quizzes; the
 **Food app (Main)** launch configuration runs the food-ordering example
-(in Lecture 4, **Library system (Main)**; in Lecture 5, open any `Main.java`
-and use **Current file**).
+(in Lecture 4, **Library system (Main)**; in Lectures 5 and 6, open the file
+with `main` and use **Current file**).
 The `live` folder contains practice exercises that may be incomplete
 during a lecture.

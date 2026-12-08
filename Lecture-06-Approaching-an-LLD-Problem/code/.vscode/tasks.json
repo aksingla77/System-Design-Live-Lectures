@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "javac: build both iterations",
+            "type": "process",
+            "command": "javac",
+            "args": [
+                "-d", "out",
+                "src/iteration1/LibrarySystem.java",
+                "src/iteration2/LibrarySystem.java"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        }
+    ]
+}
